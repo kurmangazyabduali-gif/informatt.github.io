@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoQuest - 6-сынып Информатика</title>
+    <meta name="description" content="Ойын технологиялары арқылы информатиканы оқыту порталы">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Header -->
+    <header class="top-bar">
+        <div class="container">
+            <div class="school-name">
+                <span style="font-size: 2rem;">🏫</span> «Қадыр Мырза Әлі атындағы №88 мектеп-лицей»
+            </div>
+            <div class="user-stats">
+                <div class="stat-item">⭐ <span id="global-score">0</span></div>
+                <div class="stat-item">👑 <span id="user-badge">Жаңа бастаушы</span></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="teacher-info">
+                <div class="teacher-avatar">👩‍🏫</div>
+                <h3>Алмаганбетова Динара Мухитдиновна</h3>
+                <p>Бас сарапшы мұғалім</p>
+            </div>
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="#home">🚀 Басты бет</a></li>
+                    <li><a href="#about-games">💡 Ойын технологиясы</a></li>
+                    <li class="nav-label">🐍 Python әлемі</li>
+                    <li><a href="#section15">§ 15. IDE ортасы</a></li>
+                    <li><a href="#section16">§ 16. Синтаксис</a></li>
+                    <li><a href="#section17">§ 17. Типтер</a></li>
+                    <li><a href="#section18">§ 18. Жіктеу</a></li>
+                    <li><a href="#section19">§ 19. Арифметика</a></li>
+                    <li><a href="#section20">§ 20. Енгізу/Шығару</a></li>
+                    <li><a href="#section22">§ 22. Сызықтық алгоритмдер</a></li>
+                    <li><a href="#section23">§ 23. Жобалық жұмыс</a></li>
+                    <li class="nav-label">🏁 Қорытынды</li>
+                    <li><a href="#final-exam">🧪 Үлкен тест</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Area -->
+        <main class="content-area">
+            <section id="home">
+                <h1 class="portal-title">Білім беруде ойын технологияларын пайдалану: <br><span
+                        class="gradient-text">6-сынып информатика курсы мысалында</span></h1>
+                <p class="hero-subtitle">Сәлем, жас программист! Бүгін біз Python тілін ойын арқылы меңгереміз. Дайынсың
+                    ба?</p>
+            </section>
+
+            <!-- § 15 - 20 (Logic in JS, Structure here) -->
+            <div id="lessons-container">
+                <!-- Template for sections, repeated in JS -->
+                <section id="section15" class="lesson-block">
+                    <div class="lesson-header">§ 15. IDE-мен танысу</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g15')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q15')">❓ Викторина</button>
+                    </div>
+                    <div id="g15" class="tab-content active">
+                        <div id="game15" class="game-container"></div>
+                    </div>
+                    <div id="q15" class="tab-content">
+                        <div id="quiz15" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section16" class="lesson-block">
+                    <div class="lesson-header">§ 16. Тіл әліпбиі. Синтаксис</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g16')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q16')">❓ Викторина</button>
+                    </div>
+                    <div id="g16" class="tab-content active">
+                        <div id="game16" class="game-container"></div>
+                    </div>
+                    <div id="q16" class="tab-content">
+                        <div id="quiz16" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section17" class="lesson-block">
+                    <div class="lesson-header">§ 17. Мәліметтер типтері</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g17')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q17')">❓ Викторина</button>
+                    </div>
+                    <div id="g17" class="tab-content active">
+                        <div id="game17" class="game-container"></div>
+                    </div>
+                    <div id="q17" class="tab-content">
+                        <div id="quiz17" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section18" class="lesson-block">
+                    <div class="lesson-header">§ 18. Мәліметтер типтерін жіктеу</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g18')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q18')">❓ Викторина</button>
+                    </div>
+                    <div id="g18" class="tab-content active">
+                        <div id="game18" class="game-container"></div>
+                    </div>
+                    <div id="q18" class="tab-content">
+                        <div id="quiz18" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section19" class="lesson-block">
+                    <div class="lesson-header">§ 19. Арифметикалық өрнектер</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g19')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q19')">❓ Викторина</button>
+                    </div>
+                    <div id="g19" class="tab-content active">
+                        <div id="game19" class="game-container"></div>
+                    </div>
+                    <div id="q19" class="tab-content">
+                        <div id="quiz19" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section20" class="lesson-block">
+                    <div class="lesson-header">§ 20. Мәліметтерді енгізу мен шығару</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g20')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q20')">❓ Викторина</button>
+                    </div>
+                    <div id="g20" class="tab-content active">
+                        <div id="game20" class="game-container"></div>
+                    </div>
+                    <div id="q20" class="tab-content">
+                        <div id="quiz20" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section21" class="lesson-block">
+                    <div class="lesson-header">§ 21. Мәліметтерді енгізу және шығару (Қорытынды)</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g21')">🏆 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q21')">🎓 Тест</button>
+                    </div>
+                    <div id="g21" class="tab-content active">
+                        <div id="game21" class="game-container"></div>
+                    </div>
+                    <div id="q21" class="tab-content">
+                        <div id="quiz21" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section22" class="lesson-block">
+                    <div class="lesson-header">§ 22. Сызықтық алгоритмдерді программалау</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g22')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q22')">❓ Викторина</button>
+                    </div>
+                    <div id="g22" class="tab-content active">
+                        <div id="game22" class="game-container"></div>
+                    </div>
+                    <div id="q22" class="tab-content">
+                        <div id="quiz22" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="section23" class="lesson-block">
+                    <div class="lesson-header">§ 23. Жобалық жұмыс</div>
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'g23')">🎮 Ойын</button>
+                        <button class="tab-btn" onclick="openTab(event, 'q23')">❓ Викторина</button>
+                    </div>
+                    <div id="g23" class="tab-content active">
+                        <div id="game23" class="game-container"></div>
+                    </div>
+                    <div id="q23" class="tab-content">
+                        <div id="quiz23" class="quiz-container"></div>
+                    </div>
+                </section>
+
+                <section id="final-exam" class="lesson-block" style="border-color: var(--primary);">
+                    <div class="lesson-header">🧪 ІІІ бөлім бойынша қорытынды тест</div>
+                    <div class="progress-container">
+                        <div id="exam-progress" class="progress-bar"></div>
+                    </div>
+                    <div id="final-exam-container" class="quiz-container">
+                        <div style="text-align: center;">
+                            <button class="btn btn-primary" onclick="startFinalExam()">Тестті бастау</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="feedback-message"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>«Қадыр Мырза Әлі атындағы №88 мектеп-лицей» | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
